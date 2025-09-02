@@ -1,0 +1,8 @@
+vendor/
+.env
+node_modules/
+storage/logs/
+storage/framework/
+storage/app/public/
+bootstrap/cache/
+*.sqlite
